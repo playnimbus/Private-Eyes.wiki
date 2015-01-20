@@ -1,3 +1,5 @@
+There are two different player roles that can be assigned, Murderer or Detective. They both have their own goals and abilities. 
+
 ##Murderer
 ###Goal
 The goal of the murderer is to kill all of the survivors without being killed or caught. 
