@@ -7,3 +7,6 @@ The goal of the murderer is to kill all of the survivors without being killed or
 ##Detectives
 ###Goal
 The detective must find and kill the detective by paying attention and collecting clues. A detective can inspect a player to try and find out who killed that player. 
+
+###Abilities
+The detectives have the ability to pickup [[objects]] around the [[room|rooms]] to help in taking down the murderer. 
