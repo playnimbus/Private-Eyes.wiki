@@ -3,8 +3,11 @@ Detective Doodle is a murder mystery party game where the goal is to find and ki
 ###Important Links:
 * [[Gameplay]] 
     * [[Player Roles|Roles]]
-    * [[Rooms]]
+    * [[Weapons]]
+    * [[Objects]]
+    * [[The House & Rooms|Rooms]]
     * [[Mobile App|App]]
+* Nothing Here Yet
 
 ###Production:
 Feature lists for the various stages of production for the game. 
