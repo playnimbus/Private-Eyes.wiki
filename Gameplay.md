@@ -5,7 +5,7 @@ The Solving the murder mystery by working together and killing the murderer, or 
 ##Supporting Mechanics
 
 ###Weapons
-Players can pickup weapons found around the map to either use to kill the murderer or other players. 
+Players can pickup [[weapons]] found around the map to either use to kill the murderer or other players. 
 
 ###Objects and Interactions
 There are objects in the world that players can pick up to help them, or even interact with. More on those objects can be found on the [[objects page|objects]].
